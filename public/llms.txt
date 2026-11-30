@@ -1,0 +1,22 @@
+# Aloud
+
+> Aloud is an oral assessment tool for university courses. Each student gets a short spoken viva on what the instructor taught: they explain their reasoning out loud, an AI examiner asks follow-up questions, and the instructor sees, topic by topic, who understood.
+
+- Instructors upload lecture notes, slides, readings or code; Aloud drafts questions that apply those ideas to new situations. A second AI pass checks every answer key and the instructor approves every question.
+- Each student draws different questions from a pool (about 15 minutes per student), so answers can't be shared. Built for classes of 20 to 500, including 400-student intro courses.
+- Subjects: programming, maths, science and humanities (e.g. computer science, economics, philosophy, biology).
+- Results per topic and per student, with the exact words behind each one. The instructor can change any result; signals like long silences are flagged, never automatic verdicts.
+- Student data: only the instructor and TAs see recordings; retention is set by the instructor with automatic deletion; student answers are never used to train AI models.
+- Accommodations: extra time, questions read aloud, or typed answers.
+- Status: early access. Supported by grants from NVIDIA, Cartesia and AWS Activate.
+
+## Links
+
+- [Homepage and FAQ](https://www.aloudedu.com/)
+- [About Aloud](https://www.aloudedu.com/about)
+- [Viva vs written exam](https://www.aloudedu.com/viva-vs-written-exam)
+- [How to check understanding when students use AI to write their work](https://www.aloudedu.com/check-understanding-ai-written-work)
+- [How to run oral exams in large classes](https://www.aloudedu.com/oral-exams-large-classes)
+- [Privacy policy](https://www.aloudedu.com/privacy)
+- [Terms](https://www.aloudedu.com/terms)
+- Contact: support@aloudedu.com

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.aloudedu.com/</loc></url>
-  <url><loc>https://www.aloudedu.com/privacy</loc></url>
-  <url><loc>https://www.aloudedu.com/terms</loc></url>
+  <url><loc>https://www.aloudedu.com/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.aloudedu.com/viva-vs-written-exam</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.aloudedu.com/check-understanding-ai-written-work</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.aloudedu.com/oral-exams-large-classes</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.aloudedu.com/about</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.aloudedu.com/privacy</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.aloudedu.com/terms</loc><lastmod>2026-11-01</lastmod></url>
 </urlset>
