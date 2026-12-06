@@ -6,7 +6,7 @@
 - Each student draws different questions from a pool (about 15 minutes per student), so answers can't be shared. Built for classes of 20 to 500, including 400-student intro courses.
 - Subjects: programming, maths, science and humanities (e.g. computer science, economics, philosophy, biology).
 - Results per topic and per student, with the exact words behind each one. The instructor can change any result; signals like long silences are flagged, never automatic verdicts.
-- Student data: only the instructor and TAs see recordings; retention is set by the instructor with automatic deletion; student answers are never used to train AI models.
+- Student data: spoken answers are transcribed and no voice recording is kept; only the instructor and TAs see transcripts; they are kept until the end of the term and deleted on a date agreed with the university (or sooner on request); student answers are never used to train AI models.
 - Accommodations: extra time, questions read aloud, or typed answers.
 - Status: early access. Supported by grants from NVIDIA, Cartesia and AWS Activate.
 
