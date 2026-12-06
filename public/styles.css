@@ -224,7 +224,7 @@ h2 { font-size: clamp(28px, 1.5vw + 22px, 36px); line-height: 1.12; letter-spaci
 
 /* Tablet and phone */
 @media (max-width: 760px) {
-  .site-nav a:not(.btn) { display: none; }
+  .site-nav a:not(.btn):not(.nav-signin) { display: none; }
 }
 @media (max-width: 640px) {
   .wrap { padding-left: 20px; padding-right: 20px; }
